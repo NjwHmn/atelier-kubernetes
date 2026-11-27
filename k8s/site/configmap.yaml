@@ -11,8 +11,10 @@ data:
     <html lang="fr">
       <head><meta charset="utf-8"><title>Mon site sur Kubernetes</title></head>
       <body>
-        <h1>Bienvenue sur mon site</h1>
-        <!-- TODO : personnalisez la page (votre nom, votre groupe...) -->
+        <h1>Mon premier site Kubernet</h1>
+        <p>Réalisé par Najewa Hammani</p>
+        <p>ING2-APP-RS1</p>
+        <p>Atelier Kubernetes 2026</p>
         <p>Servi par Kubernetes.</p>
       </body>
     </html>
