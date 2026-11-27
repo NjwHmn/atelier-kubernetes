@@ -61,7 +61,9 @@ site-75775484b-mzxr2   1/1     Running   0          18s    10.42.0.6   k3d-lab-a
 
 14. Bonus réalisés et remarques :
     >
+Bonus A : Mise en place d'un Ingress avec Traefik permettant d'accéder au site sur le port 8081 sans utiliser kubectl port-forward.
 
+Bonus B : Ajout d'une readinessProbe HTTP permettant de vérifier la disponibilité des pods avant de leur transmettre du trafic. Configuration des requests et limits pour maîtriser la consommation de CPU et de mémoire.
 ---
 
 **Score obtenu avec `./scripts/check.sh` :** ... / ...
